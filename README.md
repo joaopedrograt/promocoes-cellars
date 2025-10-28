@@ -15,9 +15,8 @@ Acesse o link do Streamlit para visualizar as ofertas atualizadas em tempo real.
 
 ### 🧭 Atualizar promoções
 1. Substitua as imagens em `imagens/`.
-2. Edite o arquivo `promocoes.csv` com novas promoções.
-3. Faça commit e push no GitHub.
-4. O Streamlit se atualizará automaticamente.
+2. Faça commit e push no GitHub.
+3. O Streamlit se atualizará automaticamente.
 
 ---
 
